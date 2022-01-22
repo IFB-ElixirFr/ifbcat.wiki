@@ -1,3 +1,3 @@
 Welcome to the ifbcat wiki!
 
-[[IFB training contents tutorial|training_tutorial]]
+[[IFB training contents tutorial|Training-tutorial]]
