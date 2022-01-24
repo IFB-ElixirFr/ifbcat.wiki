@@ -59,7 +59,7 @@ You can create a new session directly from the training page (which you can acce
 
 ![image](https://user-images.githubusercontent.com/1140736/150183670-9cde6aa9-a812-4de2-b6f1-d75294253ee7.png)
 
-A training session is *immediately created and saved* when you click on that button, filled with sensible default values. 
+A training session is *immediately created and saved* when you click on that button, filled with sensible default values, and marked as "Draft". 
 
 ![image](https://user-images.githubusercontent.com/1140736/149818111-7641a2aa-79df-4044-8d0d-7f1c58030e8f.png)
 
