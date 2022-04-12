@@ -31,7 +31,7 @@ It is possible that after saving, you do not get any informations for your tool.
 # Update tools
 
 If you made some change on your tool from biotool and you do not see these changements from catalogue, follow these steps :
-1. Find out your tool in catalogue et select it 
+1. Find out your tool in catalogue and select it 
 2. On the top of tool lists, you can see a dropdown menu
 3. Select `Update information from biotool` and click on `Go` button
 > This action aims to connect to Biotool to retrieve informations on your tool and load them into the catalogue DB
