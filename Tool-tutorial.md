@@ -18,11 +18,15 @@ Right now, we use BioTool [api](https://bio.tools/api/tool/) to scrape some data
 ![image](https://user-images.githubusercontent.com/27360084/162931948-5ddcab44-4d82-418d-b941-500f0b83a535.png "Admin tool page")
 
 2. Click on `Add tool` button, and type your biotoolID (without any space after or before the name) as you see in the screenshot below : 
+> Note that if you try to fill a biotoolID which is already in catalogue DB, the system will raise an error.
 
 ![image](https://user-images.githubusercontent.com/27360084/162933701-a2ee2c86-fb52-4857-a55c-476d03372719.png "Fill your biotoolID")
 
+3. Click on `Save button` and the system will scrapes data from biotool [api](https://bio.tools/api/tool/).
 
-
+It is possible that after saving you do not get any informations for your tool. That means two things : 
+* Your tool is not in biotool platform
+* You made some mistakes when you fill your biotoolID
 
 
 
