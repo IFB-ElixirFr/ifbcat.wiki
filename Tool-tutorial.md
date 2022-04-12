@@ -2,7 +2,15 @@
   <u>Purpose</u> : explain how to add new bioinformatics tool on the IFB catalogue.
 </p>
 
-# Preconditions : 
-1. Ensure that you have followed [these steps](https://github.com/IFB-ElixirFr/ifbcat/wiki/Training-tutorial#connecting-to-your-account)
+# Preconditions 
+
+Ensure that you have followed [these steps](https://github.com/IFB-ElixirFr/ifbcat/wiki/Training-tutorial#connecting-to-your-account) :
+1. Connecting to your account
+2. Access to admin dashboard
+
+# Adding tools
+
+
+
 
 
