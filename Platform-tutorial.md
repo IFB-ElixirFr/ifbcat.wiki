@@ -7,7 +7,6 @@
 Ensure that you have followed [these steps](https://github.com/IFB-ElixirFr/ifbcat/wiki/Training-tutorial#connecting-to-your-account) :
 1. Connecting to your account
 2. Access to admin dashboard
-3. Make sure your have privileges to perform CRUD operations
 3. Make sure to be **leader** or **deputy** or **maintainer** 
 > CRUD operations can be make only by this type of profil
 > However, note that we do not display **maintainer** from api and his privilege is limited to edition
