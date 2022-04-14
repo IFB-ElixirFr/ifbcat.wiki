@@ -34,7 +34,14 @@ In the tab `Team info`, these fiels are mandatories :
 * Description 
 * Homepage
 
-In the tab `Persons`, Members field are mandatory. If the member does not exist in catalogue db, you have to add him in clicking on `+` button below the field member.
+In the tab `Persons`, Members field are mandatory. To add a new member, you just need to : 
+1. Click on the member field
+2. Fill the name of the new member (firstname or name or fullname)
+3. As you type something, the system will suggest you some member already save in DB
+4. Just select your new member from the list
+> If the member does not exist in catalogue db, you have to add him in clicking on `+` button below the field member.
 
+If you want to remove a member from the field, you just need to click on the cross (`X`) which appears to the left of the member's name
+> This action will remove the member from the field but not from DB. To remove the member from DB, make sure you have the privileges for that or just contact catalogue admin.
 
 In the tab `Organisations`, only IfbMembership field is mandatory. By default, the system take **Not a member**
