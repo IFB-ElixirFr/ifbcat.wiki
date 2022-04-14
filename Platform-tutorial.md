@@ -8,6 +8,9 @@ Ensure that you have followed [these steps](https://github.com/IFB-ElixirFr/ifbc
 1. Connecting to your account
 2. Access to admin dashboard
 3. Make sure your have privileges to perform CRUD operations
+3. Make sure to be **leader** or **deputy** or **maintainer** 
+> CRUD operations can be make only by this type of profil
+> However, note that we do not display **maintainer** from api and his privilege is limited to edition
 
 # Adding platform
 
@@ -33,5 +36,6 @@ In the tab `Team info`, these fiels are mandatories :
 * Homepage
 
 In the tab `Persons`, Members field are mandatory. If the member does not exist in catalogue db, you have to add him in clicking on `+` button below the field member.
+
 
 In the tab `Organisations`, only IfbMembership field is mandatory. By default, the system take **Not a member**
