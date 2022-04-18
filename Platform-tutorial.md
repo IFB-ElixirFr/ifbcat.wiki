@@ -8,8 +8,8 @@ Ensure that you have followed [these steps](https://github.com/IFB-ElixirFr/ifbc
 1. Connecting to your account
 2. Access to admin dashboard
 3. Make sure to be **leader** or **deputy** or **maintainer** 
-> CRUD operations can be make only by this type of profil
-> However, note that we do not display **maintainer** from api and his privilege is limited to edition
+> CRUD operations can be make only by this type of profile
+> However, note that we do not publish the **maintainers** from the API, and this privilege is limited to edition
 
 # Adding platform
 
@@ -29,15 +29,15 @@ The form has several tabs that you can to fill :
 * Persons
 * Organisations
 
-In the tab `Team info`, these fiels are mandatories : 
+In the tab `Team info`, these fields are mandatory : 
 * Name 
 * Description 
 * Homepage
 
-In the tab `Persons`, Members field are mandatory. To add a new member, you just need to : 
+In the `Persons` tab, Members field are mandatory. To add a new member, you just need to: 
 1. Click on the member field
 2. Fill the name of the new member (firstname or name or fullname)
-3. As you type something, the system will suggest you some member already save in DB
+3. As you type something, the system will suggest you some member already saved in DB
 4. Just select your new member from the list
 > If the member does not exist in catalogue db, you have to add him in clicking on `+` button below the field member.
 
