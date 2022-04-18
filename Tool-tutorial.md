@@ -11,7 +11,13 @@ Ensure that you have followed [these steps](https://github.com/IFB-ElixirFr/ifbc
 
 # Adding tools
 
-Right now, we use BioTool [api](https://bio.tools/api/tool/) to scrape some datas. For that, ensure that you know the biotoolsID of your tool and follow these steps : 
+## A few word about bio.tools
+
+We use The [bio.tools](https://bio.tools) [api](https://bio.tools/api/tool/) to scrape some data. All tools you register in the IFB Catalogue will need first to be registered in the bio.tools registry. Detailed documentation regarding the registration of software in bio.tools is available [here](https://biotools.readthedocs.io/en/latest/), including a [Quickstart section](https://biotools.readthedocs.io/en/latest/quickstart_guide.html) and a (maybe slightly outdated) [IFB-specific section](https://biotools.readthedocs.io/en/latest/community_specific_guidelines.html#ifb-tools).
+
+The functional description of the tools relies mostly on the [EDAM ontology](https://edamontology.org). Practically speaking, this means that you need to browse EDAM to find the terms you need. To browse EDAM easily, we highly recommend the use of [EDAM browser](https://edamontology.github.io/edam-browser/) 
+
+For that, ensure that you know the biotoolsID of your tool and follow these steps : 
 1. From admin dashboard, find tool menu and click on it
 > Or just open this [link](https://catalogue.france-bioinformatique.fr/admin/ifbcat_api/tool/) in another tab of your browser
  
