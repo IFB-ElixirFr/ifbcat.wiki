@@ -4,7 +4,7 @@
 
 # A few word about bio.tools
 
-We use the [bio.tools](https://bio.tools) [api](https://bio.tools/api/tool/) to scrape some data. All tools you register in the IFB Catalogue will need first to be registered in the bio.tools registry. Detailed documentation regarding the registration of software in bio.tools is available [here](https://biotools.readthedocs.io/en/latest/), including a [Quickstart section](https://biotools.readthedocs.io/en/latest/quickstart_guide.html) and a (maybe slightly outdated) [IFB-specific section](https://biotools.readthedocs.io/en/latest/community_specific_guidelines.html#ifb-tools).
+We use the [bio.tools](https://bio.tools) [API](https://bio.tools/api/tool/) to scrape some data. All tools you register in the IFB Catalogue will need first to be registered in the bio.tools registry. Detailed documentation regarding the registration of software in bio.tools is available [here](https://biotools.readthedocs.io/en/latest/), including a [Quickstart section](https://biotools.readthedocs.io/en/latest/quickstart_guide.html) and a (maybe slightly outdated) [IFB-specific section](https://biotools.readthedocs.io/en/latest/community_specific_guidelines.html#ifb-tools).
 
 The functional description of the tools relies mostly on the [EDAM ontology](https://edamontology.org). Practically speaking, this means that you need to browse EDAM to find the terms you need. To browse EDAM easily, we highly recommend the use of [EDAM browser](https://edamontology.github.io/edam-browser/).
 
