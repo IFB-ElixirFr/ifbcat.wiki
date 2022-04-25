@@ -6,5 +6,7 @@ Welcome to the ifbcat wiki!
 
 [[IFB training contents tutorial|Training-tutorial]]
 
+[[IFB user management tutorial|User-management-tutorial]]
+
 
 
